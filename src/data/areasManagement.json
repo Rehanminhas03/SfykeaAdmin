@@ -1,0 +1,76 @@
+{
+  "stats": {
+    "totalAreas": 12,
+    "activeAreas": 10,
+    "totalCoverage": "245 km²",
+    "avgRevenue": "$8,125"
+  },
+  "areas": [
+    {
+      "id": "AREA-001",
+      "name": "Downtown Dubai",
+      "status": "active",
+      "partners": 6,
+      "riders": 28,
+      "bookings": 1845,
+      "revenue": "$27,675",
+      "coverage": "32 km²",
+      "color": "from-blue-400 to-blue-600"
+    },
+    {
+      "id": "AREA-002",
+      "name": "Dubai Marina",
+      "status": "active",
+      "partners": 5,
+      "riders": 24,
+      "bookings": 1520,
+      "revenue": "$22,800",
+      "coverage": "28 km²",
+      "color": "from-emerald-400 to-emerald-600"
+    },
+    {
+      "id": "AREA-003",
+      "name": "Palm Jumeirah",
+      "status": "active",
+      "partners": 3,
+      "riders": 18,
+      "bookings": 980,
+      "revenue": "$19,600",
+      "coverage": "25 km²",
+      "color": "from-purple-400 to-purple-600"
+    },
+    {
+      "id": "AREA-004",
+      "name": "Business Bay",
+      "status": "active",
+      "partners": 4,
+      "riders": 22,
+      "bookings": 1250,
+      "revenue": "$18,750",
+      "coverage": "20 km²",
+      "color": "from-cyan-400 to-cyan-600"
+    },
+    {
+      "id": "AREA-005",
+      "name": "JBR",
+      "status": "active",
+      "partners": 3,
+      "riders": 15,
+      "bookings": 890,
+      "revenue": "$13,350",
+      "coverage": "15 km²",
+      "color": "from-amber-400 to-amber-600"
+    },
+    {
+      "id": "AREA-006",
+      "name": "Al Barsha",
+      "status": "inactive",
+      "partners": 1,
+      "riders": 4,
+      "bookings": 120,
+      "revenue": "$1,800",
+      "coverage": "18 km²",
+      "color": "from-slate-400 to-slate-500"
+    }
+  ]
+}

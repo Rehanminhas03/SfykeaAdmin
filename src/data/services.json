@@ -1,0 +1,55 @@
+{
+  "stats": {
+    "totalServices": 8,
+    "active": 6,
+    "avgPrice": "$45",
+    "totalBookings": "7.4k"
+  },
+  "services": [
+    {
+      "id": "SVC-001",
+      "name": "Basic Quick Wash",
+      "category": "WASH",
+      "categoryColor": "blue",
+      "description": "Quick exterior rinse and hand dry. Perfect for regular maintenance.",
+      "status": "active",
+      "basePrice": 15,
+      "duration": "15m",
+      "features": ["Exterior Wash", "Hand Dry"],
+      "popularity": 85,
+      "bookings": 2456,
+      "icon": "Droplets",
+      "iconBg": "from-blue-100 to-blue-200"
+    },
+    {
+      "id": "SVC-002",
+      "name": "Premium Wash",
+      "category": "WASH",
+      "categoryColor": "blue",
+      "description": "Full exterior wash with wax coating and tire shine treatment.",
+      "status": "active",
+      "basePrice": 45,
+      "duration": "45m",
+      "features": ["Exterior Wash", "Wax Coating", "Tire Shine", "Window Clean"],
+      "popularity": 72,
+      "bookings": 1834,
+      "icon": "Sparkles",
+      "iconBg": "from-emerald-100 to-emerald-200"
+    },
+    {
+      "id": "SVC-003",
+      "name": "Interior Cleaning",
+      "category": "INTERIOR",
+      "categoryColor": "purple",
+      "description": "Complete interior vacuuming, dashboard wipe and seat cleaning.",
+      "status": "active",
+      "basePrice": 65,
+      "duration": "60m",
+      "features": ["Vacuum", "Dashboard Wipe", "Seat Cleaning", "Floor Mats"],
+      "popularity": 65,
+      "bookings": 1245,
+      "icon": "Wrench",
+      "iconBg": "from-purple-100 to-purple-200"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "stats": { "total": 8, "active": 5, "impressions": "124K", "clicks": "8,430" },
+  "banners": [
+    { "id": "BNR-001", "title": "Summer Wash Sale", "description": "Get 20% off all washes this summer", "imageUrl": "", "targetUrl": "/services", "placement": "Home Top", "startDate": "2025-06-01", "endDate": "2025-08-31", "impressions": 34200, "clicks": 2100, "status": "active" },
+    { "id": "BNR-002", "title": "New Package Launch", "description": "Introducing our Annual Gold package", "imageUrl": "", "targetUrl": "/packages", "placement": "Home Middle", "startDate": "2025-01-01", "endDate": "2025-12-31", "impressions": 28900, "clicks": 1840, "status": "active" },
+    { "id": "BNR-003", "title": "Refer & Earn", "description": "Refer a friend, both get AED 25 off", "imageUrl": "", "targetUrl": "/promos", "placement": "Dashboard", "startDate": "2025-01-01", "endDate": "2025-12-31", "impressions": 19400, "clicks": 1230, "status": "active" },
+    { "id": "BNR-004", "title": "Ramadan Special", "description": "Special Ramadan prices on all services", "imageUrl": "", "targetUrl": "/services", "placement": "Home Top", "startDate": "2025-03-01", "endDate": "2025-03-31", "impressions": 15600, "clicks": 980, "status": "scheduled" },
+    { "id": "BNR-005", "title": "New Year Offer", "description": "Start the new year clean — 15% off", "imageUrl": "", "targetUrl": "/promos", "placement": "Splash Screen", "startDate": "2025-01-01", "endDate": "2025-01-07", "impressions": 12100, "clicks": 890, "status": "inactive" }
+  ]
+}

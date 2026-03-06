@@ -1,0 +1,12 @@
+{
+  "stats": { "totalProducts": 18, "lowStock": 4, "totalValue": "AED 8,240", "ordersThisMonth": 34 },
+  "products": [
+    { "id": "PRD-001", "name": "Car Shampoo (5L)", "category": "Cleaning", "sku": "SHP-5L", "stock": 48, "minStock": 10, "unitPrice": 35, "supplier": "CleanChem UAE", "lastRestocked": "2025-02-10", "status": "in-stock" },
+    { "id": "PRD-002", "name": "Microfiber Cloth Set (10pcs)", "category": "Equipment", "sku": "MFC-10", "stock": 6, "minStock": 15, "unitPrice": 55, "supplier": "ProGear Dubai", "lastRestocked": "2025-01-28", "status": "low-stock" },
+    { "id": "PRD-003", "name": "Tyre Shine Spray (750ml)", "category": "Finishing", "sku": "TYR-750", "stock": 32, "minStock": 8, "unitPrice": 28, "supplier": "AutoShine Co.", "lastRestocked": "2025-02-05", "status": "in-stock" },
+    { "id": "PRD-004", "name": "Interior Cleaner (1L)", "category": "Cleaning", "sku": "INT-1L", "stock": 3, "minStock": 10, "unitPrice": 42, "supplier": "CleanChem UAE", "lastRestocked": "2025-01-15", "status": "low-stock" },
+    { "id": "PRD-005", "name": "Pressure Washer Nozzle", "category": "Equipment", "sku": "PWN-01", "stock": 12, "minStock": 5, "unitPrice": 120, "supplier": "ProGear Dubai", "lastRestocked": "2025-01-20", "status": "in-stock" },
+    { "id": "PRD-006", "name": "Wax Polish (500ml)", "category": "Finishing", "sku": "WAX-500", "stock": 0, "minStock": 8, "unitPrice": 65, "supplier": "AutoShine Co.", "lastRestocked": "2024-12-10", "status": "out-of-stock" },
+    { "id": "PRD-007", "name": "Glass Cleaner (1L)", "category": "Cleaning", "sku": "GLS-1L", "stock": 25, "minStock": 10, "unitPrice": 22, "supplier": "CleanChem UAE", "lastRestocked": "2025-02-12", "status": "in-stock" }
+  ]
+}

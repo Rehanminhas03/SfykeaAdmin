@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "total": 24,
+    "active": 12,
+    "usedCount": 847,
+    "totalSaved": "AED 12,340"
+  },
+  "promos": [
+    { "id": "PROMO-001", "code": "WASH20", "description": "20% off all washes", "type": "percentage", "discount": 20, "minOrder": 50, "usageLimit": 100, "usedCount": 67, "expiry": "2025-03-31", "status": "active" },
+    { "id": "PROMO-002", "code": "NEWUSER", "description": "AED 30 off for new users", "type": "fixed", "discount": 30, "minOrder": 0, "usageLimit": 500, "usedCount": 234, "expiry": "2025-12-31", "status": "active" },
+    { "id": "PROMO-003", "code": "SUMMER15", "description": "Summer special 15% off", "type": "percentage", "discount": 15, "minOrder": 80, "usageLimit": 200, "usedCount": 200, "expiry": "2024-08-31", "status": "expired" },
+    { "id": "PROMO-004", "code": "VIP50", "description": "AED 50 off for VIP members", "type": "fixed", "discount": 50, "minOrder": 150, "usageLimit": 50, "usedCount": 18, "expiry": "2025-06-30", "status": "active" },
+    { "id": "PROMO-005", "code": "WEEKEND10", "description": "10% off on weekends", "type": "percentage", "discount": 10, "minOrder": 0, "usageLimit": 1000, "usedCount": 328, "expiry": "2025-12-31", "status": "active" },
+    { "id": "PROMO-006", "code": "RAMADAN25", "description": "Ramadan special 25% off", "type": "percentage", "discount": 25, "minOrder": 60, "usageLimit": 300, "usedCount": 300, "expiry": "2024-04-10", "status": "expired" }
+  ]
+}

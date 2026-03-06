@@ -1,0 +1,75 @@
+{
+  "stats": {
+    "activeSessions": 3,
+    "loginAttempts": "1,247",
+    "failedLogins": 12,
+    "twoFactorEnabled": true
+  },
+  "sessions": [
+    {
+      "id": "SES-001",
+      "device": "MacBook Pro - Chrome",
+      "deviceIcon": "Monitor",
+      "location": "Dubai, UAE",
+      "ip": "192.168.1.***",
+      "lastActive": "Active now",
+      "isCurrent": true
+    },
+    {
+      "id": "SES-002",
+      "device": "iPhone 15 Pro - Safari",
+      "deviceIcon": "Smartphone",
+      "location": "Dubai, UAE",
+      "ip": "192.168.1.***",
+      "lastActive": "2 hours ago",
+      "isCurrent": false
+    },
+    {
+      "id": "SES-003",
+      "device": "Windows PC - Edge",
+      "deviceIcon": "Monitor",
+      "location": "Abu Dhabi, UAE",
+      "ip": "10.0.0.***",
+      "lastActive": "1 day ago",
+      "isCurrent": false
+    }
+  ],
+  "activityLog": [
+    {
+      "id": "LOG-001",
+      "action": "Password changed",
+      "description": "Account password was updated",
+      "timestamp": "Jan 29, 2025 - 10:30 AM",
+      "icon": "KeyRound",
+      "color": "text-blue-600",
+      "bg": "bg-blue-50"
+    },
+    {
+      "id": "LOG-002",
+      "action": "New device login",
+      "description": "Login from iPhone 15 Pro - Safari",
+      "timestamp": "Jan 28, 2025 - 3:15 PM",
+      "icon": "Smartphone",
+      "color": "text-emerald-600",
+      "bg": "bg-emerald-50"
+    },
+    {
+      "id": "LOG-003",
+      "action": "Failed login attempt",
+      "description": "Invalid password from unknown IP",
+      "timestamp": "Jan 27, 2025 - 11:45 PM",
+      "icon": "AlertTriangle",
+      "color": "text-red-600",
+      "bg": "bg-red-50"
+    },
+    {
+      "id": "LOG-004",
+      "action": "2FA enabled",
+      "description": "Two-factor authentication activated",
+      "timestamp": "Jan 25, 2025 - 9:00 AM",
+      "icon": "ShieldCheck",
+      "color": "text-purple-600",
+      "bg": "bg-purple-50"
+    }
+  ]
+}

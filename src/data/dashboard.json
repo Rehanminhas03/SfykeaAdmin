@@ -1,0 +1,65 @@
+{
+  "statCards": [
+    {
+      "id": "total-bookings",
+      "label": "Total Bookings",
+      "value": "12,842",
+      "trend": { "direction": "up", "percentage": "12.4%" },
+      "progress": 70,
+      "icon": "CalendarDays",
+      "color": "blue"
+    },
+    {
+      "id": "monthly-revenue",
+      "label": "Monthly Revenue",
+      "value": "$45,280",
+      "trend": { "direction": "up", "percentage": "8.2%" },
+      "progress": 85,
+      "icon": "DollarSign",
+      "color": "emerald"
+    },
+    {
+      "id": "active-riders",
+      "label": "Active Riders",
+      "value": "1,048",
+      "trend": { "direction": "down", "percentage": "3.1%" },
+      "progress": 40,
+      "icon": "Bike",
+      "color": "cyan"
+    },
+    {
+      "id": "avg-satisfaction",
+      "label": "Avg. Satisfaction",
+      "value": "98.2%",
+      "trend": { "direction": "up", "percentage": "1.4%" },
+      "progress": 98,
+      "icon": "Star",
+      "color": "purple"
+    }
+  ],
+  "revenueChart": {
+    "points": [
+      { "date": "Oct 01", "value": 25000 },
+      { "date": "Oct 05", "value": 22000 },
+      { "date": "Oct 10", "value": 20000 },
+      { "date": "Oct 14", "value": 30000 },
+      { "date": "Oct 18", "value": 25000 },
+      { "date": "Oct 21", "value": 35000 },
+      { "date": "Oct 25", "value": 28000 },
+      { "date": "Oct 28", "value": 40000 },
+      { "date": "Nov 01", "value": 45280 }
+    ],
+    "total": "$45,280",
+    "trend": { "direction": "up", "percentage": "8.2%" },
+    "period": "daily"
+  },
+  "bookingStatus": {
+    "total": "1.2k",
+    "label": "Tasks",
+    "segments": [
+      { "label": "Active Washes", "value": 75, "color": "#3B82F6" },
+      { "label": "Completed", "value": 20, "color": "#10B981" },
+      { "label": "Pending", "value": 5, "color": "#CBD5E1" }
+    ]
+  }
+}

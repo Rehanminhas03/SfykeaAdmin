@@ -1,0 +1,93 @@
+{
+  "stats": {
+    "totalRiders": 156,
+    "onlineNow": 48,
+    "avgRating": 4.8,
+    "totalJobs": "12.4k"
+  },
+  "pendingApplications": 5,
+  "riders": [
+    {
+      "id": "RDR-001",
+      "name": "Ahmed Khan",
+      "phone": "+971 50 111 2222",
+      "initials": "AK",
+      "avatarColor": "from-blue-400 to-blue-600",
+      "statusDotColor": "bg-emerald-500",
+      "partner": "CleanWheels Co.",
+      "areas": ["Downtown", "Marina"],
+      "vehicle": { "type": "Van", "plate": "ABC 1234" },
+      "rating": 4.9,
+      "jobs": 342,
+      "status": "online",
+      "detail": {
+        "email": "ahmed.khan@email.com",
+        "joinedDate": "Apr 5, 2024",
+        "totalEarnings": "AED 34,200",
+        "completionRate": "98%",
+        "avgServiceTime": "38 min",
+        "recentJobs": [
+          { "id": "SF-9042", "service": "Full Wash + Interior", "area": "Dubai Marina", "date": "Today, 2:30 PM", "amount": "AED 150" },
+          { "id": "SF-9037", "service": "Premium Wash", "area": "Downtown", "date": "Yesterday, 10:00 AM", "amount": "AED 200" },
+          { "id": "SF-9031", "service": "Exterior Only", "area": "Marina", "date": "Jan 27, 3:00 PM", "amount": "AED 80" }
+        ]
+      }
+    },
+    {
+      "id": "RDR-002",
+      "name": "Mohammed Rashid",
+      "phone": "+971 55 333 4444",
+      "initials": "MR",
+      "avatarColor": "from-purple-400 to-purple-600",
+      "statusDotColor": "bg-blue-500",
+      "partner": "SparkleShine LLC",
+      "areas": ["Palm"],
+      "vehicle": { "type": "Motorcycle", "plate": "XYZ 5678" },
+      "rating": 4.7,
+      "jobs": 215,
+      "status": "busy",
+      "detail": {
+        "email": "m.rashid@email.com",
+        "joinedDate": "Jul 12, 2024",
+        "totalEarnings": "AED 21,500",
+        "completionRate": "95%",
+        "avgServiceTime": "42 min",
+        "recentJobs": [
+          { "id": "SF-9040", "service": "Premium Detail", "area": "Palm Jumeirah", "date": "Today, 11:00 AM", "amount": "AED 350" },
+          { "id": "SF-9033", "service": "Full Wash", "area": "Palm", "date": "Jan 28, 9:00 AM", "amount": "AED 120" }
+        ]
+      }
+    },
+    {
+      "id": "RDR-003",
+      "name": "Khalid Salem",
+      "phone": "+971 50 555 6666",
+      "initials": "KS",
+      "avatarColor": "from-emerald-400 to-emerald-600",
+      "statusDotColor": "bg-slate-400",
+      "partner": "CleanWheels Co.",
+      "areas": ["Business Bay"],
+      "vehicle": { "type": "Van", "plate": "DEF 9012" },
+      "rating": 4.5,
+      "jobs": 189,
+      "status": "offline",
+      "detail": {
+        "email": "khalid.salem@email.com",
+        "joinedDate": "Aug 20, 2024",
+        "totalEarnings": "AED 18,900",
+        "completionRate": "91%",
+        "avgServiceTime": "45 min",
+        "recentJobs": [
+          { "id": "SF-9028", "service": "Interior Cleaning", "area": "Business Bay", "date": "Jan 27, 2:00 PM", "amount": "AED 180" },
+          { "id": "SF-9022", "service": "Full Wash", "area": "Business Bay", "date": "Jan 26, 11:00 AM", "amount": "AED 120" }
+        ]
+      }
+    }
+  ],
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 16,
+    "totalItems": 156,
+    "itemsPerPage": 10
+  }
+}

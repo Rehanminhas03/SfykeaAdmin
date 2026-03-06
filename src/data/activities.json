@@ -1,0 +1,36 @@
+{
+  "entries": [
+    {
+      "id": "act-1",
+      "icon": "Rocket",
+      "color": "blue",
+      "description": "<strong>Rider #42</strong> started premium wash for <span class=\"text-primary font-bold\">Ahmed M.</span>",
+      "meta": "Just Now",
+      "location": "Dubai Marina"
+    },
+    {
+      "id": "act-2",
+      "icon": "CheckCircle",
+      "color": "emerald",
+      "description": "Payment received for <strong>Booking #9284</strong>",
+      "meta": "12 Min Ago",
+      "location": "$45.00"
+    },
+    {
+      "id": "act-3",
+      "icon": "UserPlus",
+      "color": "purple",
+      "description": "New partner <strong>CleanWheels Co.</strong> onboarded",
+      "meta": "45 Min Ago",
+      "location": "Abu Dhabi"
+    },
+    {
+      "id": "act-4",
+      "icon": "AlertTriangle",
+      "color": "red",
+      "description": "Rider <strong>Kevin S.</strong> reported delay",
+      "meta": "1 Hour Ago",
+      "location": "Traffic"
+    }
+  ]
+}

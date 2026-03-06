@@ -1,0 +1,12 @@
+{
+  "stats": { "pending": 8, "approved": 23, "rejected": 5, "onLeaveToday": 3 },
+  "leaves": [
+    { "id": "LVE-001", "riderName": "Mohammed Ali", "riderId": "RDR-001", "type": "Sick Leave", "from": "2025-02-20", "to": "2025-02-22", "days": 3, "reason": "Fever and flu symptoms", "appliedAt": "2025-02-19", "status": "approved" },
+    { "id": "LVE-002", "riderName": "Ahmed Khan", "riderId": "RDR-002", "type": "Emergency", "from": "2025-02-23", "to": "2025-02-23", "days": 1, "reason": "Family emergency", "appliedAt": "2025-02-23", "status": "pending" },
+    { "id": "LVE-003", "riderName": "Bilal Hassan", "riderId": "RDR-003", "type": "Annual Leave", "from": "2025-03-01", "to": "2025-03-05", "days": 5, "reason": "Personal travel", "appliedAt": "2025-02-15", "status": "pending" },
+    { "id": "LVE-004", "riderName": "Usman Tariq", "riderId": "RDR-004", "type": "Sick Leave", "from": "2025-02-10", "to": "2025-02-11", "days": 2, "reason": "Stomach infection", "appliedAt": "2025-02-10", "status": "approved" },
+    { "id": "LVE-005", "riderName": "Zain Shah", "riderId": "RDR-005", "type": "Annual Leave", "from": "2025-01-15", "to": "2025-01-20", "days": 6, "reason": "Wedding", "appliedAt": "2025-01-10", "status": "approved" },
+    { "id": "LVE-006", "riderName": "Kamran Malik", "riderId": "RDR-006", "type": "Sick Leave", "from": "2025-02-05", "to": "2025-02-06", "days": 2, "reason": "No reason provided", "appliedAt": "2025-02-05", "status": "rejected" },
+    { "id": "LVE-007", "riderName": "Hassan Raza", "riderId": "RDR-007", "type": "Emergency", "from": "2025-02-25", "to": "2025-02-26", "days": 2, "reason": "Urgent family matter", "appliedAt": "2025-02-24", "status": "pending" }
+  ]
+}

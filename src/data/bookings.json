@@ -1,0 +1,168 @@
+{
+  "stats": {
+    "totalToday": 156,
+    "pending": 24,
+    "inProgress": 18,
+    "completed": 114
+  },
+  "bookings": [
+    {
+      "id": "SF-9042",
+      "customer": {
+        "name": "Ahmad Hassan",
+        "phone": "+971 50 123 4567",
+        "initials": "AH",
+        "avatarColor": "from-blue-400 to-blue-600"
+      },
+      "service": "Full Wash + Interior",
+      "rider": {
+        "name": "Mohammed Ali",
+        "initials": "MA"
+      },
+      "area": "Dubai Marina",
+      "scheduledDate": "Today, 2:30 PM",
+      "scheduledTime": "2:30 PM - 3:30 PM",
+      "amount": "AED 150",
+      "status": "in-progress",
+      "detail": {
+        "address": "Villa 402, Street 12, Dubai Marina",
+        "partner": "CleanWheels Co.",
+        "rating": 4,
+        "totalValue": "AED 150.00",
+        "partnerShare": "AED 105.00",
+        "partnerPercent": "70%",
+        "platformFee": "AED 45.00",
+        "platformPercent": "30%",
+        "timeline": [
+          { "step": "Booking Placed", "time": "2:20 PM", "detail": "Customer App", "status": "completed" },
+          { "step": "Partner Accepted", "time": "2:22 PM", "detail": "CleanWheels Admin", "status": "completed" },
+          { "step": "Rider On The Way", "time": "2:28 PM", "detail": "Rider App (GPS Active)", "status": "active" },
+          { "step": "Service Started", "time": "Est. 2:35 PM", "detail": "Estimated", "status": "upcoming" }
+        ],
+        "notes": [
+          { "author": "Admin (Sarah)", "authorType": "admin", "text": "Customer called to verify rider arrival time. Confirmed rider is 2 mins away." },
+          { "author": "System", "authorType": "system", "text": "Payment status updated to 'PAID' via Stripe (ch_3Nf921)." }
+        ]
+      }
+    },
+    {
+      "id": "SF-9041",
+      "customer": {
+        "name": "Sara Khalid",
+        "phone": "+971 55 987 6543",
+        "initials": "SK",
+        "avatarColor": "from-purple-400 to-purple-600"
+      },
+      "service": "Exterior Only",
+      "rider": null,
+      "area": "JBR",
+      "scheduledDate": "Today, 3:00 PM",
+      "scheduledTime": "3:00 PM - 3:45 PM",
+      "amount": "AED 80",
+      "status": "pending",
+      "detail": {
+        "address": "Apt 1204, Sadaf Tower, JBR",
+        "partner": "SparkleRide LLC",
+        "rating": 5,
+        "totalValue": "AED 80.00",
+        "partnerShare": "AED 56.00",
+        "partnerPercent": "70%",
+        "platformFee": "AED 24.00",
+        "platformPercent": "30%",
+        "timeline": [
+          { "step": "Booking Placed", "time": "2:45 PM", "detail": "Customer App", "status": "completed" },
+          { "step": "Awaiting Partner", "time": "Pending", "detail": "Waiting for acceptance", "status": "active" },
+          { "step": "Rider Assignment", "time": "—", "detail": "Not yet assigned", "status": "upcoming" },
+          { "step": "Service Started", "time": "—", "detail": "Estimated: 3:00 PM", "status": "upcoming" }
+        ],
+        "notes": [
+          { "author": "System", "authorType": "system", "text": "Booking created. Awaiting partner confirmation." }
+        ]
+      }
+    },
+    {
+      "id": "SF-9040",
+      "customer": {
+        "name": "Fatima Al Maktoum",
+        "phone": "+971 52 456 7890",
+        "initials": "FA",
+        "avatarColor": "from-emerald-400 to-emerald-600"
+      },
+      "service": "Premium Detail",
+      "rider": {
+        "name": "Rashid Omar",
+        "initials": "RO"
+      },
+      "area": "Downtown Dubai",
+      "scheduledDate": "Today, 11:00 AM",
+      "scheduledTime": "11:00 AM - 12:30 PM",
+      "amount": "AED 350",
+      "status": "completed",
+      "detail": {
+        "address": "Burj Khalifa Residences, Suite 2401",
+        "partner": "CleanWheels Co.",
+        "rating": 5,
+        "totalValue": "AED 350.00",
+        "partnerShare": "AED 245.00",
+        "partnerPercent": "70%",
+        "platformFee": "AED 105.00",
+        "platformPercent": "30%",
+        "timeline": [
+          { "step": "Booking Placed", "time": "10:30 AM", "detail": "Customer App", "status": "completed" },
+          { "step": "Partner Accepted", "time": "10:32 AM", "detail": "CleanWheels Admin", "status": "completed" },
+          { "step": "Rider Arrived", "time": "10:55 AM", "detail": "GPS Confirmed", "status": "completed" },
+          { "step": "Service Completed", "time": "12:15 PM", "detail": "Rated 5 stars", "status": "completed" }
+        ],
+        "notes": [
+          { "author": "Rider (Rashid)", "authorType": "admin", "text": "Premium detail completed. Customer very satisfied." },
+          { "author": "System", "authorType": "system", "text": "Payment of AED 350.00 processed successfully." }
+        ]
+      }
+    },
+    {
+      "id": "SF-9039",
+      "customer": {
+        "name": "Omar Bin Ali",
+        "phone": "+971 58 321 6789",
+        "initials": "OB",
+        "avatarColor": "from-amber-400 to-amber-600"
+      },
+      "service": "Full Wash",
+      "rider": {
+        "name": "Yusuf Khan",
+        "initials": "YK"
+      },
+      "area": "Business Bay",
+      "scheduledDate": "Yesterday, 4:00 PM",
+      "scheduledTime": "4:00 PM - 5:00 PM",
+      "amount": "AED 120",
+      "status": "cancelled",
+      "detail": {
+        "address": "Executive Tower B, Business Bay",
+        "partner": "FastClean LLC",
+        "rating": 3,
+        "totalValue": "AED 120.00",
+        "partnerShare": "AED 84.00",
+        "partnerPercent": "70%",
+        "platformFee": "AED 36.00",
+        "platformPercent": "30%",
+        "timeline": [
+          { "step": "Booking Placed", "time": "3:30 PM", "detail": "Customer App", "status": "completed" },
+          { "step": "Partner Accepted", "time": "3:35 PM", "detail": "FastClean Admin", "status": "completed" },
+          { "step": "Cancelled by Customer", "time": "3:50 PM", "detail": "Reason: Schedule conflict", "status": "active" },
+          { "step": "Refund Initiated", "time": "3:55 PM", "detail": "Full refund processed", "status": "completed" }
+        ],
+        "notes": [
+          { "author": "System", "authorType": "system", "text": "Booking cancelled by customer. Reason: Schedule conflict." },
+          { "author": "System", "authorType": "system", "text": "Refund of AED 120.00 processed to original payment method." }
+        ]
+      }
+    }
+  ],
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 16,
+    "totalItems": 156,
+    "itemsPerPage": 10
+  }
+}

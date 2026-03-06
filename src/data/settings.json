@@ -1,0 +1,31 @@
+{
+  "general": {
+    "platformName": "SFYKEA",
+    "tagline": "Premium Car Care Services",
+    "timezone": "Asia/Dubai (GMT+4)",
+    "currency": "USD ($)",
+    "language": "English",
+    "dateFormat": "DD/MM/YYYY"
+  },
+  "notifications": {
+    "emailNotifications": true,
+    "smsAlerts": true,
+    "pushNotifications": true,
+    "bookingUpdates": true,
+    "paymentAlerts": true,
+    "marketingEmails": false
+  },
+  "business": {
+    "operatingHoursStart": "08:00 AM",
+    "operatingHoursEnd": "10:00 PM",
+    "maxBookingsPerSlot": 5,
+    "advanceBookingDays": 14,
+    "cancellationWindow": "2 hours"
+  },
+  "commission": {
+    "defaultRate": "15%",
+    "premiumRate": "12%",
+    "newPartnerRate": "18%",
+    "payoutSchedule": "Weekly"
+  }
+}

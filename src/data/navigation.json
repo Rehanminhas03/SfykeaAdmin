@@ -1,0 +1,66 @@
+{
+  "groups": [
+    {
+      "id": "main",
+      "label": "Main Menu",
+      "items": [
+        { "id": "dashboard", "label": "Dashboard", "icon": "LayoutDashboard", "href": "/" },
+        { "id": "bookings", "label": "Bookings", "icon": "Calendar", "href": "/bookings" },
+        { "id": "partners", "label": "Partners", "icon": "Handshake", "href": "/partners" },
+        { "id": "riders", "label": "Riders", "icon": "Bike", "href": "/riders" },
+        { "id": "customers", "label": "Customers", "icon": "Users", "href": "/customers" }
+      ]
+    },
+    {
+      "id": "management",
+      "label": "Management",
+      "items": [
+        { "id": "areas", "label": "Areas", "icon": "MapPin", "href": "/areas" },
+        { "id": "services", "label": "Services", "icon": "Wrench", "href": "/services" },
+        { "id": "packages", "label": "Packages", "icon": "Package", "href": "/packages" },
+        { "id": "promos", "label": "Promos", "icon": "Tag", "href": "/promos" },
+        { "id": "prices", "label": "Manage Prices", "icon": "DollarSign", "href": "/prices" },
+        { "id": "banners", "label": "Banners", "icon": "ImageIcon", "href": "/banners" },
+        { "id": "payments", "label": "Payments", "icon": "CreditCard", "href": "/payments" },
+        { "id": "analytics", "label": "Analytics", "icon": "BarChart3", "href": "/analytics" }
+      ]
+    },
+    {
+      "id": "operations",
+      "label": "Operations",
+      "items": [
+        { "id": "notifications", "label": "Send Notification", "icon": "Megaphone", "href": "/notifications" },
+        { "id": "leaves", "label": "Leaves", "icon": "CalendarX", "href": "/leaves" },
+        { "id": "riders-activity", "label": "Riders Activity", "icon": "Activity", "href": "/riders-activity" },
+        { "id": "riders-products", "label": "Riders Products", "icon": "ShoppingBag", "href": "/riders-products" },
+        { "id": "salary", "label": "Riders Salary & CA", "icon": "Banknote", "href": "/salary" }
+      ]
+    },
+    {
+      "id": "support",
+      "label": "Support",
+      "items": [
+        {
+          "id": "call-support",
+          "label": "Support Center",
+          "icon": "Headphones",
+          "href": "/call-support",
+          "children": [
+            { "id": "issue-logs", "label": "Issue Logs", "icon": "FileText", "href": "/call-support#issues" },
+            { "id": "complaints-logs", "label": "Complaints Logs", "icon": "MessageSquare", "href": "/call-support#complaints" },
+            { "id": "riders-complaints", "label": "Rider Complaints", "icon": "Bike", "href": "/call-support#riders" },
+            { "id": "booking-logs", "label": "Booking Logs", "icon": "Calendar", "href": "/call-support#bookings" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "system",
+      "label": "System",
+      "items": [
+        { "id": "settings", "label": "Settings", "icon": "Settings", "href": "/settings" },
+        { "id": "security", "label": "Security", "icon": "Shield", "href": "/security" }
+      ]
+    }
+  ]
+}

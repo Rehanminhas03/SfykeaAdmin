@@ -1,0 +1,157 @@
+{
+  "stats": {
+    "totalCustomers": "8,542",
+    "newThisMonth": "+324",
+    "premiumMembers": "1,248",
+    "repeatRate": "68%"
+  },
+  "customers": [
+    {
+      "id": "CUS-001",
+      "name": "Johnathan Wick",
+      "initials": "JW",
+      "avatarColor": "from-blue-400 to-blue-600",
+      "membershipTier": "Platinum",
+      "membershipBg": "bg-amber-50",
+      "membershipText": "text-amber-600",
+      "email": "john.wick@email.com",
+      "phone": "+971 50 123 4567",
+      "location": "Downtown Dubai",
+      "bookings": 47,
+      "totalSpent": "$2,340",
+      "lastBookingDate": "Jan 28, 2025",
+      "lastBookingRelative": "2 days ago",
+      "status": "active",
+      "detail": {
+        "address": "Burj Vista Tower 2, Apt 3204",
+        "joinedDate": "Feb 12, 2024",
+        "avgOrderValue": "$49.79",
+        "preferredService": "Premium Wash",
+        "preferredPayment": "Credit Card",
+        "recentBookings": [
+          { "id": "SF-9042", "service": "Full Wash + Interior", "date": "Jan 28, 2025", "amount": "$150", "status": "completed" },
+          { "id": "SF-9030", "service": "Premium Wash", "date": "Jan 22, 2025", "amount": "$65", "status": "completed" },
+          { "id": "SF-9018", "service": "Interior Cleaning", "date": "Jan 15, 2025", "amount": "$45", "status": "completed" }
+        ]
+      }
+    },
+    {
+      "id": "CUS-002",
+      "name": "Sarah Connor",
+      "initials": "SC",
+      "avatarColor": "from-purple-400 to-purple-600",
+      "membershipTier": "Gold",
+      "membershipBg": "bg-blue-50",
+      "membershipText": "text-blue-600",
+      "email": "sarah.c@email.com",
+      "phone": "+971 55 987 6543",
+      "location": "Marina District",
+      "bookings": 23,
+      "totalSpent": "$1,150",
+      "lastBookingDate": "Jan 29, 2025",
+      "lastBookingRelative": "Today",
+      "status": "active",
+      "detail": {
+        "address": "Marina Promenade, Tower B, Apt 1506",
+        "joinedDate": "May 20, 2024",
+        "avgOrderValue": "$50.00",
+        "preferredService": "Full Detail",
+        "preferredPayment": "Apple Pay",
+        "recentBookings": [
+          { "id": "SF-9041", "service": "Exterior Only", "date": "Jan 29, 2025", "amount": "$80", "status": "pending" },
+          { "id": "SF-9025", "service": "Full Detail", "date": "Jan 20, 2025", "amount": "$120", "status": "completed" }
+        ]
+      }
+    },
+    {
+      "id": "CUS-003",
+      "name": "Michael Jordan",
+      "initials": "MJ",
+      "avatarColor": "from-emerald-400 to-emerald-600",
+      "membershipTier": "Regular",
+      "membershipBg": "bg-slate-100",
+      "membershipText": "text-slate-500",
+      "email": "mj23@email.com",
+      "phone": "+971 50 456 7890",
+      "location": "Palm Jumeirah",
+      "bookings": 8,
+      "totalSpent": "$420",
+      "lastBookingDate": "Jan 25, 2025",
+      "lastBookingRelative": "5 days ago",
+      "status": "active",
+      "detail": {
+        "address": "Shoreline Apartments, Bldg 8, Unit 402",
+        "joinedDate": "Oct 3, 2024",
+        "avgOrderValue": "$52.50",
+        "preferredService": "Premium Wash",
+        "preferredPayment": "Cash",
+        "recentBookings": [
+          { "id": "SF-9015", "service": "Premium Wash", "date": "Jan 25, 2025", "amount": "$65", "status": "completed" },
+          { "id": "SF-9008", "service": "Exterior Only", "date": "Jan 18, 2025", "amount": "$35", "status": "completed" }
+        ]
+      }
+    },
+    {
+      "id": "CUS-004",
+      "name": "Fatima Al-Maktoum",
+      "initials": "FA",
+      "avatarColor": "from-cyan-400 to-cyan-600",
+      "membershipTier": "Platinum",
+      "membershipBg": "bg-amber-50",
+      "membershipText": "text-amber-600",
+      "email": "fatima.m@email.com",
+      "phone": "+971 50 222 3333",
+      "location": "Business Bay",
+      "bookings": 52,
+      "totalSpent": "$3,890",
+      "lastBookingDate": "Jan 27, 2025",
+      "lastBookingRelative": "3 days ago",
+      "status": "active",
+      "detail": {
+        "address": "Executive Tower K, Suite 5501",
+        "joinedDate": "Jan 8, 2024",
+        "avgOrderValue": "$74.81",
+        "preferredService": "Premium Detail",
+        "preferredPayment": "Credit Card",
+        "recentBookings": [
+          { "id": "SF-9040", "service": "Premium Detail", "date": "Jan 27, 2025", "amount": "$350", "status": "completed" },
+          { "id": "SF-9029", "service": "Full Wash + Interior", "date": "Jan 21, 2025", "amount": "$150", "status": "completed" },
+          { "id": "SF-9019", "service": "Premium Wash", "date": "Jan 14, 2025", "amount": "$65", "status": "completed" }
+        ]
+      }
+    },
+    {
+      "id": "CUS-005",
+      "name": "Robert Kim",
+      "initials": "RK",
+      "avatarColor": "from-slate-400 to-slate-600",
+      "membershipTier": "Regular",
+      "membershipBg": "bg-slate-100",
+      "membershipText": "text-slate-500",
+      "email": "robert.k@email.com",
+      "phone": "+971 54 444 5555",
+      "location": "JBR",
+      "bookings": 3,
+      "totalSpent": "$95",
+      "lastBookingDate": "Dec 15, 2024",
+      "lastBookingRelative": "45 days ago",
+      "status": "inactive",
+      "detail": {
+        "address": "Amwaj 3, JBR, Apt 807",
+        "joinedDate": "Nov 28, 2024",
+        "avgOrderValue": "$31.67",
+        "preferredService": "Basic Quick Wash",
+        "preferredPayment": "Google Pay",
+        "recentBookings": [
+          { "id": "SF-8920", "service": "Basic Quick Wash", "date": "Dec 15, 2024", "amount": "$15", "status": "completed" }
+        ]
+      }
+    }
+  ],
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 855,
+    "totalItems": 8542,
+    "itemsPerPage": 10
+  }
+}

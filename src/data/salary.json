@@ -1,0 +1,11 @@
+{
+  "stats": { "totalPaid": "AED 48,200", "pending": "AED 12,400", "totalRiders": 18, "avgSalary": "AED 2,678" },
+  "salaries": [
+    { "id": "SAL-001", "riderName": "Mohammed Ali", "riderId": "RDR-001", "baseSalary": 2000, "commissionEarned": 1240, "bonuses": 300, "deductions": 0, "netPay": 3540, "month": "Feb 2025", "jobsCompleted": 186, "status": "paid", "paidOn": "2025-02-28" },
+    { "id": "SAL-002", "riderName": "Ahmed Khan", "riderId": "RDR-002", "baseSalary": 2000, "commissionEarned": 980, "bonuses": 150, "deductions": 100, "netPay": 3030, "month": "Feb 2025", "jobsCompleted": 147, "status": "paid", "paidOn": "2025-02-28" },
+    { "id": "SAL-003", "riderName": "Bilal Hassan", "riderId": "RDR-003", "baseSalary": 2000, "commissionEarned": 860, "bonuses": 0, "deductions": 0, "netPay": 2860, "month": "Feb 2025", "jobsCompleted": 129, "status": "pending", "paidOn": "" },
+    { "id": "SAL-004", "riderName": "Usman Tariq", "riderId": "RDR-004", "baseSalary": 1800, "commissionEarned": 620, "bonuses": 0, "deductions": 200, "netPay": 2220, "month": "Feb 2025", "jobsCompleted": 93, "status": "pending", "paidOn": "" },
+    { "id": "SAL-005", "riderName": "Zain Shah", "riderId": "RDR-005", "baseSalary": 2000, "commissionEarned": 1100, "bonuses": 200, "deductions": 0, "netPay": 3300, "month": "Feb 2025", "jobsCompleted": 165, "status": "paid", "paidOn": "2025-02-28" },
+    { "id": "SAL-006", "riderName": "Kamran Malik", "riderId": "RDR-006", "baseSalary": 1800, "commissionEarned": 340, "bonuses": 0, "deductions": 300, "netPay": 1840, "month": "Feb 2025", "jobsCompleted": 51, "status": "pending", "paidOn": "" }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "stats": {
+    "totalRevenue": "$145,280",
+    "revenueTrend": "+12.4% this month",
+    "transactions": "3,842",
+    "transactionsLabel": "This month",
+    "platformFee": "$21,792",
+    "platformFeeLabel": "15% commission",
+    "pendingPayouts": "$8,450",
+    "pendingPayoutsLabel": "12 partners"
+  },
+  "revenueBars": [
+    { "day": "Mon", "height": 60 },
+    { "day": "Tue", "height": 80 },
+    { "day": "Wed", "height": 45 },
+    { "day": "Thu", "height": 90 },
+    { "day": "Fri", "height": 100 },
+    { "day": "Sat", "height": 85 },
+    { "day": "Sun", "height": 70, "isActive": true }
+  ],
+  "paymentMethods": [
+    {
+      "name": "Credit Card",
+      "subtitle": "Visa, Mastercard",
+      "icon": "CreditCard",
+      "iconBg": "bg-blue-100",
+      "iconColor": "text-blue-600",
+      "percentage": 65,
+      "amount": "$94,432"
+    },
+    {
+      "name": "Digital Wallet",
+      "subtitle": "Apple Pay, Google Pay",
+      "icon": "Wallet",
+      "iconBg": "bg-purple-100",
+      "iconColor": "text-purple-600",
+      "percentage": 25,
+      "amount": "$36,320"
+    },
+    {
+      "name": "Cash",
+      "subtitle": "On delivery",
+      "icon": "Banknote",
+      "iconBg": "bg-emerald-100",
+      "iconColor": "text-emerald-600",
+      "percentage": 10,
+      "amount": "$14,528"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "TXN-8842",
+      "customer": { "name": "Ahmad Hassan", "initials": "AH", "avatarColor": "from-blue-400 to-blue-600" },
+      "service": "Premium Wash",
+      "amount": "$45.00",
+      "method": "Credit Card",
+      "methodIcon": "CreditCard",
+      "date": "Jan 29, 2025",
+      "status": "completed",
+      "detail": {
+        "bookingId": "SF-9042",
+        "partner": "CleanWheels Co.",
+        "area": "Dubai Marina",
+        "subtotal": "$45.00",
+        "platformFee": "$6.75",
+        "partnerPayout": "$38.25",
+        "cardLast4": "4242",
+        "transactionRef": "ch_3Nf921_abc"
+      }
+    },
+    {
+      "id": "TXN-8841",
+      "customer": { "name": "Sara Khalid", "initials": "SK", "avatarColor": "from-purple-400 to-purple-600" },
+      "service": "Interior Cleaning",
+      "amount": "$65.00",
+      "method": "Apple Pay",
+      "methodIcon": "Wallet",
+      "date": "Jan 29, 2025",
+      "status": "completed",
+      "detail": {
+        "bookingId": "SF-9041",
+        "partner": "SparkleRide LLC",
+        "area": "JBR",
+        "subtotal": "$65.00",
+        "platformFee": "$9.75",
+        "partnerPayout": "$55.25",
+        "walletType": "Apple Pay",
+        "transactionRef": "pi_3Ng822_def"
+      }
+    },
+    {
+      "id": "TXN-8840",
+      "customer": { "name": "Mohammed Ali", "initials": "MA", "avatarColor": "from-emerald-400 to-emerald-600" },
+      "service": "Basic Quick Wash",
+      "amount": "$15.00",
+      "method": "Cash",
+      "methodIcon": "Banknote",
+      "date": "Jan 29, 2025",
+      "status": "pending",
+      "detail": {
+        "bookingId": "SF-9040",
+        "partner": "CleanWheels Co.",
+        "area": "Downtown Dubai",
+        "subtotal": "$15.00",
+        "platformFee": "$2.25",
+        "partnerPayout": "$12.75",
+        "transactionRef": "cash_pending_001"
+      }
+    },
+    {
+      "id": "TXN-8839",
+      "customer": { "name": "Fatima Al Maktoum", "initials": "FA", "avatarColor": "from-cyan-400 to-cyan-600" },
+      "service": "Premium Detail",
+      "amount": "$120.00",
+      "method": "Credit Card",
+      "methodIcon": "CreditCard",
+      "date": "Jan 28, 2025",
+      "status": "completed",
+      "detail": {
+        "bookingId": "SF-9039",
+        "partner": "SparkleRide LLC",
+        "area": "Business Bay",
+        "subtotal": "$120.00",
+        "platformFee": "$18.00",
+        "partnerPayout": "$102.00",
+        "cardLast4": "8888",
+        "transactionRef": "ch_3Nh123_ghi"
+      }
+    },
+    {
+      "id": "TXN-8838",
+      "customer": { "name": "Omar Bin Ali", "initials": "OB", "avatarColor": "from-amber-400 to-amber-600" },
+      "service": "Premium Wash",
+      "amount": "$45.00",
+      "method": "Google Pay",
+      "methodIcon": "Wallet",
+      "date": "Jan 28, 2025",
+      "status": "cancelled",
+      "detail": {
+        "bookingId": "SF-9038",
+        "partner": "FastClean LLC",
+        "area": "Palm Jumeirah",
+        "subtotal": "$45.00",
+        "platformFee": "$6.75",
+        "partnerPayout": "$38.25",
+        "walletType": "Google Pay",
+        "transactionRef": "refund_3Ni456_jkl"
+      }
+    }
+  ],
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 385,
+    "totalItems": 3842,
+    "itemsPerPage": 10
+  }
+}

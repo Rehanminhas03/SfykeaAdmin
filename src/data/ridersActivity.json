@@ -1,0 +1,11 @@
+{
+  "stats": { "onlineNow": 14, "avgJobsToday": 6, "totalHoursToday": "84h", "topRider": "Mohammed Ali" },
+  "activities": [
+    { "id": "ACT-001", "riderName": "Mohammed Ali", "riderId": "RDR-001", "area": "Dubai Marina", "status": "online", "jobsToday": 9, "hoursOnline": "7h 20m", "lastActive": "2 min ago", "earnings": "AED 540", "rating": 4.9 },
+    { "id": "ACT-002", "riderName": "Ahmed Khan", "riderId": "RDR-002", "area": "Downtown Dubai", "status": "on-job", "jobsToday": 7, "hoursOnline": "6h 45m", "lastActive": "Active now", "earnings": "AED 420", "rating": 4.8 },
+    { "id": "ACT-003", "riderName": "Bilal Hassan", "riderId": "RDR-003", "area": "JBR", "status": "online", "jobsToday": 6, "hoursOnline": "5h 10m", "lastActive": "5 min ago", "earnings": "AED 360", "rating": 4.7 },
+    { "id": "ACT-004", "riderName": "Usman Tariq", "riderId": "RDR-004", "area": "Business Bay", "status": "offline", "jobsToday": 4, "hoursOnline": "3h 30m", "lastActive": "2h ago", "earnings": "AED 240", "rating": 4.6 },
+    { "id": "ACT-005", "riderName": "Zain Shah", "riderId": "RDR-005", "area": "Palm Jumeirah", "status": "on-job", "jobsToday": 8, "hoursOnline": "7h 00m", "lastActive": "Active now", "earnings": "AED 480", "rating": 4.9 },
+    { "id": "ACT-006", "riderName": "Kamran Malik", "riderId": "RDR-006", "area": "Al Barsha", "status": "offline", "jobsToday": 2, "hoursOnline": "1h 45m", "lastActive": "4h ago", "earnings": "AED 120", "rating": 4.3 }
+  ]
+}

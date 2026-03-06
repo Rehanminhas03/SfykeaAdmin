@@ -1,0 +1,43 @@
+{
+  "stats": {
+    "totalRevenue": "$145,280",
+    "revenueTrend": "+12.4%",
+    "totalBookings": "3,842",
+    "bookingsTrend": "+8.2%",
+    "avgOrderValue": "$37.80",
+    "aovTrend": "+3.1%",
+    "customerGrowth": "+324",
+    "growthTrend": "+15.6%"
+  },
+  "monthlyRevenue": [
+    { "month": "Jul", "value": 65 },
+    { "month": "Aug", "value": 72 },
+    { "month": "Sep", "value": 58 },
+    { "month": "Oct", "value": 80 },
+    { "month": "Nov", "value": 85 },
+    { "month": "Dec", "value": 92 },
+    { "month": "Jan", "value": 100 }
+  ],
+  "bookingsByService": [
+    { "service": "Basic Quick Wash", "count": 2456, "percentage": 33, "color": "bg-blue-500" },
+    { "service": "Premium Wash", "count": 1834, "percentage": 25, "color": "bg-emerald-500" },
+    { "service": "Interior Cleaning", "count": 1245, "percentage": 17, "color": "bg-purple-500" },
+    { "service": "Full Detail", "count": 986, "percentage": 13, "color": "bg-cyan-500" },
+    { "service": "Others", "count": 879, "percentage": 12, "color": "bg-slate-400" }
+  ],
+  "topAreas": [
+    { "name": "Downtown Dubai", "bookings": 1845, "revenue": "$27,675", "growth": "+18%" },
+    { "name": "Dubai Marina", "bookings": 1520, "revenue": "$22,800", "growth": "+12%" },
+    { "name": "Palm Jumeirah", "bookings": 980, "revenue": "$19,600", "growth": "+22%" },
+    { "name": "Business Bay", "bookings": 1250, "revenue": "$18,750", "growth": "+9%" },
+    { "name": "JBR", "bookings": 890, "revenue": "$13,350", "growth": "+15%" }
+  ],
+  "recentMetrics": {
+    "peakHour": "2:00 PM - 4:00 PM",
+    "peakDay": "Saturday",
+    "avgCompletionTime": "42 min",
+    "cancellationRate": "3.2%",
+    "customerSatisfaction": "4.8/5",
+    "riderUtilization": "78%"
+  }
+}

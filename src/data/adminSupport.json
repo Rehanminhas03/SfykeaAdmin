@@ -1,0 +1,19 @@
+{
+  "stats": { "openUserComplaints": 7, "openRiderComplaints": 5, "openIssues": 3, "resolvedThisWeek": 41 },
+  "userComplaints": [
+    { "id": "UC-001", "subject": "Charged twice for one booking", "userId": "USR-001", "userName": "Ahmed Hassan", "email": "ahmed@email.com", "phone": "+971 50 111 2222", "bookingId": "SF-9042", "createdAt": "2025-02-23 08:30", "priority": "high", "status": "open" },
+    { "id": "UC-002", "subject": "Account locked without reason", "userId": "USR-002", "userName": "Sara Ali", "email": "sara@email.com", "phone": "+971 55 333 4444", "bookingId": "", "createdAt": "2025-02-22 14:00", "priority": "medium", "status": "in-progress" },
+    { "id": "UC-003", "subject": "Refund not received after 7 days", "userId": "USR-003", "userName": "Khalid Omar", "email": "khalid@email.com", "phone": "+971 50 777 8888", "bookingId": "SF-9030", "createdAt": "2025-02-21 11:00", "priority": "high", "status": "open" },
+    { "id": "UC-004", "subject": "Wrong service charged", "userId": "USR-004", "userName": "Fatima Zain", "email": "fatima@email.com", "phone": "+971 52 444 5555", "bookingId": "SF-9025", "createdAt": "2025-02-20 09:15", "priority": "medium", "status": "resolved" }
+  ],
+  "riderComplaints": [
+    { "id": "RC-001", "subject": "Rider was rude to customer", "riderName": "Kamran Malik", "riderId": "RDR-006", "reportedBy": "Aisha Tariq", "bookingId": "SF-9038", "createdAt": "2025-02-22 16:00", "priority": "high", "status": "open" },
+    { "id": "RC-002", "subject": "Rider did not complete the job", "riderName": "Usman Tariq", "riderId": "RDR-004", "reportedBy": "Hassan Raza", "bookingId": "SF-9035", "createdAt": "2025-02-21 13:00", "priority": "medium", "status": "in-progress" },
+    { "id": "RC-003", "subject": "Rider used wrong products", "riderName": "Bilal Hassan", "riderId": "RDR-003", "reportedBy": "Omar Farooq", "bookingId": "SF-9028", "createdAt": "2025-02-20 10:00", "priority": "low", "status": "resolved" }
+  ],
+  "issues": [
+    { "id": "ADM-001", "title": "Payment gateway timeout errors", "category": "Technical", "reportedBy": "System", "createdAt": "2025-02-23 07:00", "priority": "critical", "status": "open" },
+    { "id": "ADM-002", "title": "Notification delivery delays", "category": "Infrastructure", "reportedBy": "Admin Team", "createdAt": "2025-02-22 15:30", "priority": "medium", "status": "in-progress" },
+    { "id": "ADM-003", "title": "Dashboard analytics not loading", "category": "Technical", "reportedBy": "Admin Team", "createdAt": "2025-02-21 09:00", "priority": "low", "status": "resolved" }
+  ]
+}

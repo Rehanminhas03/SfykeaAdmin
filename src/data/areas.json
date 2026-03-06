@@ -1,0 +1,8 @@
+{
+  "areas": [
+    { "id": "downtown-dubai", "name": "Downtown Dubai", "revenue": "$12,400", "progress": 85 },
+    { "id": "marina-district", "name": "Marina District", "revenue": "$9,200", "progress": 65 },
+    { "id": "palm-jumeirah", "name": "Palm Jumeirah", "revenue": "$7,800", "progress": 50 },
+    { "id": "business-bay", "name": "Business Bay", "revenue": "$5,100", "progress": 35 }
+  ]
+}

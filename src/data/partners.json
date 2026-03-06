@@ -1,0 +1,117 @@
+{
+  "stats": {
+    "totalPartners": 24,
+    "active": 18,
+    "totalRiders": 156,
+    "coveredAreas": 12
+  },
+  "partners": [
+    {
+      "id": "PTR-001",
+      "name": "CleanWheels Co.",
+      "contactPerson": "Ahmad Rashid",
+      "areas": ["Dubai Marina", "JBR", "Palm Jumeirah"],
+      "riderCount": 24,
+      "bookingCount": 1250,
+      "revenue": "AED 187,500",
+      "commission": "AED 28,125",
+      "status": "active",
+      "initials": "CW",
+      "avatarColor": "from-blue-400 to-blue-600",
+      "detail": {
+        "email": "ahmad@cleanwheels.ae",
+        "phone": "+971 50 111 2222",
+        "joinedDate": "Mar 15, 2024",
+        "commissionRate": "15%",
+        "avgRating": 4.8,
+        "completionRate": "96%",
+        "responseTime": "< 5 min",
+        "recentBookings": [
+          { "id": "SF-9042", "customer": "Ahmad Hassan", "service": "Full Wash + Interior", "date": "Today", "amount": "AED 150" },
+          { "id": "SF-9038", "customer": "Layla Ahmed", "service": "Premium Wash", "date": "Yesterday", "amount": "AED 200" },
+          { "id": "SF-9035", "customer": "Noor Khalid", "service": "Exterior Only", "date": "Jan 27", "amount": "AED 80" }
+        ]
+      }
+    },
+    {
+      "id": "PTR-002",
+      "name": "SparkleRide LLC",
+      "contactPerson": "Mohammed Khan",
+      "areas": ["Downtown Dubai", "Business Bay"],
+      "riderCount": 18,
+      "bookingCount": 890,
+      "revenue": "AED 133,500",
+      "commission": "AED 20,025",
+      "status": "active",
+      "initials": "SR",
+      "avatarColor": "from-emerald-400 to-emerald-600",
+      "detail": {
+        "email": "info@sparkleride.ae",
+        "phone": "+971 55 333 4444",
+        "joinedDate": "Jun 1, 2024",
+        "commissionRate": "15%",
+        "avgRating": 4.6,
+        "completionRate": "93%",
+        "responseTime": "< 8 min",
+        "recentBookings": [
+          { "id": "SF-9040", "customer": "Fatima Al Maktoum", "service": "Premium Detail", "date": "Today", "amount": "AED 350" },
+          { "id": "SF-9036", "customer": "Yusuf Ali", "service": "Full Wash", "date": "Yesterday", "amount": "AED 120" }
+        ]
+      }
+    },
+    {
+      "id": "PTR-003",
+      "name": "AquaShine Services",
+      "contactPerson": "Sara Al Mahmoud",
+      "areas": ["Jumeirah", "Al Barsha"],
+      "riderCount": 12,
+      "bookingCount": 0,
+      "revenue": "AED 0",
+      "commission": "AED 0",
+      "status": "pending",
+      "initials": "AS",
+      "avatarColor": "from-amber-400 to-amber-600",
+      "detail": {
+        "email": "sara@aquashine.ae",
+        "phone": "+971 52 555 6666",
+        "joinedDate": "Jan 20, 2025",
+        "commissionRate": "18%",
+        "avgRating": 0,
+        "completionRate": "—",
+        "responseTime": "—",
+        "recentBookings": []
+      }
+    },
+    {
+      "id": "PTR-004",
+      "name": "GoldenWash UAE",
+      "contactPerson": "Khalid Ibrahim",
+      "areas": ["Deira", "Bur Dubai", "Al Karama"],
+      "riderCount": 8,
+      "bookingCount": 342,
+      "revenue": "AED 51,300",
+      "commission": "AED 7,695",
+      "status": "suspended",
+      "initials": "GW",
+      "avatarColor": "from-red-400 to-red-600",
+      "detail": {
+        "email": "khalid@goldenwash.ae",
+        "phone": "+971 58 777 8888",
+        "joinedDate": "Sep 10, 2024",
+        "commissionRate": "15%",
+        "avgRating": 3.2,
+        "completionRate": "72%",
+        "responseTime": "> 20 min",
+        "recentBookings": [
+          { "id": "SF-9020", "customer": "Ali Bin Saeed", "service": "Full Wash", "date": "Jan 25", "amount": "AED 120" }
+        ]
+      }
+    }
+  ],
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 3,
+    "totalItems": 24,
+    "itemsPerPage": 10
+  }
+}

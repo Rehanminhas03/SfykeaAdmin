@@ -1,0 +1,43 @@
+{
+  "transactions": [
+    {
+      "id": "#SF-9042",
+      "customer": {
+        "name": "Johnathan Wick",
+        "memberType": "Platinum Member"
+      },
+      "serviceType": "Exterior Steam Wash",
+      "amount": "$32.00",
+      "status": "completed",
+      "date": "2025-01-15"
+    },
+    {
+      "id": "#SF-9041",
+      "customer": {
+        "name": "Sarah Connor",
+        "memberType": "New User"
+      },
+      "serviceType": "Full Interior Detail",
+      "amount": "$85.00",
+      "status": "in-progress",
+      "date": "2025-01-15"
+    },
+    {
+      "id": "#SF-9040",
+      "customer": {
+        "name": "Michael Jordan",
+        "memberType": "Gold Member"
+      },
+      "serviceType": "Basic Quick Wash",
+      "amount": "$15.00",
+      "status": "pending",
+      "date": "2025-01-14"
+    }
+  ],
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1285,
+    "totalItems": 12842,
+    "itemsPerPage": 10
+  }
+}
