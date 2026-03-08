@@ -541,7 +541,7 @@ function computeRevenueChartData(bookings: FsBooking[]): RevenueChartData {
   }));
   const currentVal = last6[last6.length - 1]?.[1] || 0;
   const prevVal = last6[last6.length - 2]?.[1] || 0;
-  const trendPct = prevVal > 0 ? `${Math.abs(((currentVal - prevVal) / prevVal) * 100).toFixed(1)}%` : "\u2014";
+  const trendPct = prevVal > 0 ? `${Math.abs(((currentVal - prevVal) / prevVal) * 100).toFixed(0)}%` : "\u2014";
   const direction: "up" | "down" = currentVal >= prevVal ? "up" : "down";
   const total = currentVal > 0 ? `PKR ${Math.round(currentVal).toLocaleString()}` : "\u2014";
   return { points: points.length > 0 ? points : [{ date: "\u2014", value: 0 }], total, trend: { direction, percentage: trendPct }, period: "monthly" };
@@ -569,7 +569,7 @@ export function computeDashboardData(
 
   function monthTrend(curVal: number, prevVal: number): { direction: "up" | "down"; percentage: string } {
     if (prevVal === 0) return { direction: "up", percentage: "\u2014" };
-    const pct = Math.abs(((curVal - prevVal) / prevVal) * 100).toFixed(1);
+    const pct = Math.abs(((curVal - prevVal) / prevVal) * 100).toFixed(0);
     return { direction: curVal >= prevVal ? "up" : "down", percentage: `${pct}%` };
   }
 
@@ -602,7 +602,7 @@ export function computeDashboardData(
   ];
 
   const bookingStatusData: BookingStatusData = {
-    total: totalBookings > 1000 ? `${(totalBookings / 1000).toFixed(1)}k` : totalBookings.toString(),
+    total: totalBookings > 1000 ? `${(totalBookings / 1000).toFixed(0)}k` : totalBookings.toString(),
     label: "Total Bookings",
     segments: [
       { label: "Completed", value: Math.round((statusCounts.completed / (totalBookings || 1)) * 100), color: "#10B981" },
@@ -828,7 +828,7 @@ export function computePaymentStats(payments: UIPayment[]): {
   let revenueTrend = "—";
   if (lastMonthRev > 0) {
     const pct = ((thisMonthRev - lastMonthRev) / lastMonthRev) * 100;
-    revenueTrend = `${pct >= 0 ? "↑" : "↓"} ${Math.abs(pct).toFixed(1)}%`;
+    revenueTrend = `${pct >= 0 ? "↑" : "↓"} ${Math.abs(pct).toFixed(0)}%`;
   }
 
   // Payment method breakdown

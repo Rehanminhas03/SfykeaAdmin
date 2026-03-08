@@ -1,6 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import SidebarNavGroup from "./SidebarNavGroup";
 import SidebarUserProfile from "./SidebarUserProfile";
@@ -14,7 +15,26 @@ export default function Sidebar() {
   const { sidebarOpen, setSidebarOpen } = useSidebar();
 
   const groups = navigationData.groups as NavGroup[];
-  const user = userData as UserProfile;
+  const fallback = userData as UserProfile;
+
+  const [user, setUser] = useState<UserProfile>(fallback);
+
+  useEffect(() => {
+    try {
+      const raw = localStorage.getItem("adminAuth");
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed.name || parsed.email) {
+          setUser({
+            name: parsed.name || fallback.name,
+            email: parsed.email || fallback.email,
+            role: parsed.role || fallback.role,
+            avatarUrl: fallback.avatarUrl,
+          });
+        }
+      }
+    } catch { /* use fallback */ }
+  }, [fallback.name, fallback.email, fallback.role, fallback.avatarUrl]);
 
   return (
     <>

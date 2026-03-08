@@ -23,6 +23,7 @@ export interface Partner {
   imageUrl?: string;
   cnicFrontUrl?: string;
   cnicBackUrl?: string;
+  phoneVerified?: boolean;
 }
 
 export interface PartnerStats {

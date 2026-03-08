@@ -707,6 +707,7 @@ export interface FsPartner {
   cnicFrontUrl?: string;
   cnicBackUrl?: string;
   passwordHash?: string;
+  phoneVerified?: boolean;
   [key: string]: unknown;
 }
 
@@ -730,6 +731,7 @@ export interface FsPartnerRider {
   cnicBackUrl?: string;
   bikeImageUrl?: string;
   appPassword?: string;
+  phoneVerified?: boolean;
   [key: string]: unknown;
 }
 

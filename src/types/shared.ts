@@ -45,4 +45,5 @@ export interface SharedPartnerRider {
   cnicBackUrl?: string;
   bikeImageUrl?: string;
   appPassword?: string;
+  phoneVerified?: boolean;
 }

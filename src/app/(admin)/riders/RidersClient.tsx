@@ -22,6 +22,7 @@ import { Trash2 } from "lucide-react";
 import ConfirmationDialog from "@/components/ui/ConfirmationDialog";
 import EditRiderDialog from "@/components/riders/EditRiderDialog";
 import CreateRiderDialog from "@/components/riders/CreateRiderDialog";
+import ImageLightbox from "@/components/ui/ImageLightbox";
 import { useRiderExport } from "@/hooks/useRiderExport";
 import {
   exportAllRiders,
@@ -74,6 +75,7 @@ export default function RidersClient() {
   const [createDialog, setCreateDialog] = useState(false);
   const [credentialsDialog, setCredentialsDialog] = useState<{ email: string; password: string } | null>(null);
   const [isDeleting, setIsDeleting] = useState(false);
+  const [lightboxUrl, setLightboxUrl] = useState<string | null>(null);
 
   const { exportRiders } = useRiderExport();
 
@@ -659,8 +661,8 @@ export default function RidersClient() {
                     {selected.detail.bikeImageUrl && (
                       <div>
                         <p className="text-[10px] text-slate-400 uppercase font-bold mb-1.5">Vehicle Photo</p>
-                        <div className="rounded-xl overflow-hidden border border-border-light">
-                          <img src={selected.detail.bikeImageUrl} alt="Vehicle" className="w-full max-h-40 object-cover" />
+                        <div className="rounded-xl overflow-hidden border border-border-light cursor-pointer" onClick={() => setLightboxUrl(selected.detail.bikeImageUrl!)}>
+                          <img src={selected.detail.bikeImageUrl} alt="Vehicle" className="w-full max-h-40 object-cover hover:opacity-80 transition-opacity" />
                         </div>
                       </div>
                     )}
@@ -669,16 +671,16 @@ export default function RidersClient() {
                         {selected.detail.cnicFrontUrl && (
                           <div>
                             <p className="text-[10px] text-slate-400 uppercase font-bold mb-1.5">CNIC Front</p>
-                            <div className="rounded-lg overflow-hidden border border-border-light">
-                              <img src={selected.detail.cnicFrontUrl} alt="CNIC Front" className="w-full max-h-28 object-cover" />
+                            <div className="rounded-lg overflow-hidden border border-border-light cursor-pointer" onClick={() => setLightboxUrl(selected.detail.cnicFrontUrl!)}>
+                              <img src={selected.detail.cnicFrontUrl} alt="CNIC Front" className="w-full max-h-28 object-cover hover:opacity-80 transition-opacity" />
                             </div>
                           </div>
                         )}
                         {selected.detail.cnicBackUrl && (
                           <div>
                             <p className="text-[10px] text-slate-400 uppercase font-bold mb-1.5">CNIC Back</p>
-                            <div className="rounded-lg overflow-hidden border border-border-light">
-                              <img src={selected.detail.cnicBackUrl} alt="CNIC Back" className="w-full max-h-28 object-cover" />
+                            <div className="rounded-lg overflow-hidden border border-border-light cursor-pointer" onClick={() => setLightboxUrl(selected.detail.cnicBackUrl!)}>
+                              <img src={selected.detail.cnicBackUrl} alt="CNIC Back" className="w-full max-h-28 object-cover hover:opacity-80 transition-opacity" />
                             </div>
                           </div>
                         )}
@@ -785,6 +787,8 @@ export default function RidersClient() {
           </div>
         </div>
       )}
+
+      <ImageLightbox url={lightboxUrl} onClose={() => setLightboxUrl(null)} />
     </div>
   );
 }

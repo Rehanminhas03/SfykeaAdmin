@@ -44,9 +44,15 @@ export default function AdminLoginPage() {
       }
 
       const adminDoc = snapshot.docs[0];
+      const adminData = adminDoc.data();
       localStorage.setItem(
         "adminAuth",
-        JSON.stringify({ email: email.trim(), adminId: adminDoc.id })
+        JSON.stringify({
+          email: email.trim(),
+          adminId: adminDoc.id,
+          name: adminData.name || adminData.Name || "",
+          role: adminData.role || adminData.Role || "Super Owner",
+        })
       );
       router.replace("/");
     } catch (err) {
@@ -69,6 +75,7 @@ export default function AdminLoginPage() {
               width={80}
               height={80}
               className="object-contain"
+              unoptimized
             />
           </div>
           <h1 className="text-2xl font-black text-white tracking-tight">SFYKEA Admin</h1>

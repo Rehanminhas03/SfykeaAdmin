@@ -15,6 +15,7 @@ import {
 } from "@/components/ui/Table";
 import ApproveRejectDialog from "@/components/partners/ApproveRejectDialog";
 import CreatePartnerDialog from "@/components/partners/CreatePartnerDialog";
+import ImageLightbox from "@/components/ui/ImageLightbox";
 import { iconMap } from "@/lib/constants";
 import { approvePartner, rejectPartner, approveRider, rejectRider, createPartner, resetPartnerPassword } from "./actions";
 import type { StatusType } from "@/types";
@@ -56,6 +57,7 @@ function fsPartnerToPartner(sp: FsPartner): Partner {
     imageUrl: sp.imageUrl,
     cnicFrontUrl: sp.cnicFrontUrl,
     cnicBackUrl: sp.cnicBackUrl,
+    phoneVerified: !!sp.phoneVerified,
   };
 }
 
@@ -79,6 +81,7 @@ function fsRiderToRiderWithPartner(r: FsPartnerRider, partnerMap: Map<string, st
     cnicBackUrl: r.cnicBackUrl || "",
     bikeImageUrl: r.bikeImageUrl || "",
     appPassword: (r.appPassword as string) || "",
+    phoneVerified: !!r.phoneVerified,
     partnerName: partnerMap.get(r.partnerId || "") || r.partnerName || "Unknown Partner",
   };
 }
@@ -120,6 +123,7 @@ export default function PartnersPage() {
   const [createDialog, setCreateDialog] = useState(false);
   const [resetDialog, setResetDialog] = useState<{ open: boolean; partnerId: string; partnerName: string }>({ open: false, partnerId: "", partnerName: "" });
   const [resetPassword, setResetPassword] = useState("");
+  const [lightboxUrl, setLightboxUrl] = useState<string | null>(null);
 
   useEffect(() => {
     dispatch(fetchPartners());
@@ -556,7 +560,7 @@ export default function PartnersPage() {
                 <div className={`size-14 rounded-2xl overflow-hidden flex-shrink-0 ${!selected.imageUrl ? `bg-gradient-to-br ${selected.avatarColor} flex items-center justify-center text-white font-bold text-lg shadow-lg` : "shadow-lg"}`}>
                   {selected.imageUrl ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={selected.imageUrl} alt={selected.name} className="w-full h-full object-cover" />
+                    <img src={selected.imageUrl} alt={selected.name} className="w-full h-full object-cover cursor-pointer" onClick={() => setLightboxUrl(selected.imageUrl!)} />
                   ) : selected.initials}
                 </div>
                 <div>
@@ -576,6 +580,13 @@ export default function PartnersPage() {
                     {PhoneIcon && <PhoneIcon size={14} className="text-slate-400" />}{selected.phone}
                   </div>
                 )}
+              </div>
+              {/* Verification Badges */}
+              <div className="flex items-center gap-3 mt-3">
+                <span className={`inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full ${selected.phoneVerified ? "bg-emerald-50 text-emerald-600" : "bg-red-50 text-red-500"}`}>
+                  <span className="material-symbols-outlined text-[14px]">{selected.phoneVerified ? "verified" : "cancel"}</span>
+                  Phone {selected.phoneVerified ? "Verified" : "Not Verified"}
+                </span>
               </div>
             </section>
 
@@ -598,7 +609,7 @@ export default function PartnersPage() {
                   <p className="text-[10px] font-semibold text-text-muted mb-1.5">Front</p>
                   {selected.cnicFrontUrl ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={selected.cnicFrontUrl} alt="CNIC Front" className="w-full rounded-xl object-cover max-h-28" />
+                    <img src={selected.cnicFrontUrl} alt="CNIC Front" className="w-full rounded-xl object-cover max-h-28 cursor-pointer hover:opacity-80 transition-opacity" onClick={() => setLightboxUrl(selected.cnicFrontUrl!)} />
                   ) : (
                     <div className="w-full h-20 bg-slate-100 rounded-xl flex items-center justify-center border border-dashed border-slate-300">
                       <span className="text-[10px] text-slate-400">Not uploaded</span>
@@ -609,7 +620,7 @@ export default function PartnersPage() {
                   <p className="text-[10px] font-semibold text-text-muted mb-1.5">Back</p>
                   {selected.cnicBackUrl ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={selected.cnicBackUrl} alt="CNIC Back" className="w-full rounded-xl object-cover max-h-28" />
+                    <img src={selected.cnicBackUrl} alt="CNIC Back" className="w-full rounded-xl object-cover max-h-28 cursor-pointer hover:opacity-80 transition-opacity" onClick={() => setLightboxUrl(selected.cnicBackUrl!)} />
                   ) : (
                     <div className="w-full h-20 bg-slate-100 rounded-xl flex items-center justify-center border border-dashed border-slate-300">
                       <span className="text-[10px] text-slate-400">Not uploaded</span>
@@ -691,7 +702,7 @@ export default function PartnersPage() {
                 <div className="size-14 rounded-2xl bg-slate-100 flex items-center justify-center text-slate-400 shadow-lg overflow-hidden shrink-0">
                   {selectedRider.bikeImageUrl ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={selectedRider.bikeImageUrl} alt={selectedRider.name} className="w-full h-full object-cover" />
+                    <img src={selectedRider.bikeImageUrl} alt={selectedRider.name} className="w-full h-full object-cover cursor-pointer" onClick={() => setLightboxUrl(selectedRider.bikeImageUrl!)} />
                   ) : (
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
                   )}
@@ -707,6 +718,12 @@ export default function PartnersPage() {
                   {MailIcon && <MailIcon size={14} className="text-slate-400" />}{selectedRider.email}
                 </div>
               )}
+              <div className="flex items-center gap-3 mt-2">
+                <span className={`inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full ${selectedRider.phoneVerified ? "bg-emerald-50 text-emerald-600" : "bg-red-50 text-red-500"}`}>
+                  <span className="material-symbols-outlined text-[14px]">{selectedRider.phoneVerified ? "verified" : "cancel"}</span>
+                  Phone {selectedRider.phoneVerified ? "Verified" : "Not Verified"}
+                </span>
+              </div>
             </section>
 
             <DrawerSection title="Partner Information">
@@ -736,7 +753,7 @@ export default function PartnersPage() {
                   <p className="text-[10px] font-semibold text-text-muted mb-1.5">Bike / Vehicle</p>
                   {selectedRider.bikeImageUrl ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={selectedRider.bikeImageUrl} alt="Bike" className="w-full rounded-xl object-cover max-h-40" />
+                    <img src={selectedRider.bikeImageUrl} alt="Bike" className="w-full rounded-xl object-cover max-h-40 cursor-pointer hover:opacity-80 transition-opacity" onClick={() => setLightboxUrl(selectedRider.bikeImageUrl!)} />
                   ) : (
                     <div className="w-full h-24 bg-slate-100 rounded-xl flex items-center justify-center border border-dashed border-slate-300">
                       <span className="text-xs text-slate-400">No image uploaded</span>
@@ -749,7 +766,7 @@ export default function PartnersPage() {
                     <p className="text-[10px] font-semibold text-text-muted mb-1.5">CNIC Front</p>
                     {selectedRider.cnicFrontUrl ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={selectedRider.cnicFrontUrl} alt="CNIC Front" className="w-full rounded-xl object-cover max-h-28" />
+                      <img src={selectedRider.cnicFrontUrl} alt="CNIC Front" className="w-full rounded-xl object-cover max-h-28 cursor-pointer hover:opacity-80 transition-opacity" onClick={() => setLightboxUrl(selectedRider.cnicFrontUrl!)} />
                     ) : (
                       <div className="w-full h-20 bg-slate-100 rounded-xl flex items-center justify-center border border-dashed border-slate-300">
                         <span className="text-[10px] text-slate-400">Not uploaded</span>
@@ -760,7 +777,7 @@ export default function PartnersPage() {
                     <p className="text-[10px] font-semibold text-text-muted mb-1.5">CNIC Back</p>
                     {selectedRider.cnicBackUrl ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={selectedRider.cnicBackUrl} alt="CNIC Back" className="w-full rounded-xl object-cover max-h-28" />
+                      <img src={selectedRider.cnicBackUrl} alt="CNIC Back" className="w-full rounded-xl object-cover max-h-28 cursor-pointer hover:opacity-80 transition-opacity" onClick={() => setLightboxUrl(selectedRider.cnicBackUrl!)} />
                     ) : (
                       <div className="w-full h-20 bg-slate-100 rounded-xl flex items-center justify-center border border-dashed border-slate-300">
                         <span className="text-[10px] text-slate-400">Not uploaded</span>
@@ -806,6 +823,8 @@ export default function PartnersPage() {
         onClose={() => setCreateDialog(false)}
         onSave={handleCreatePartner}
       />
+
+      <ImageLightbox url={lightboxUrl} onClose={() => setLightboxUrl(null)} />
     </div>
   );
 }

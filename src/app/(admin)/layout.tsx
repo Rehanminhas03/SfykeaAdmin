@@ -20,7 +20,7 @@ export default function AdminLayout({
           <AdminEventsConnector />
           <Sidebar />
           <Navbar />
-          <main className="ml-0 lg:ml-[260px] pt-20 p-4 sm:p-6 max-w-[1600px] mx-auto">
+          <main className="ml-0 lg:ml-[260px] pt-24 p-4 sm:p-6 max-w-[1600px] mx-auto">
             {children}
           </main>
         </div>
